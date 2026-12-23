@@ -1,0 +1,222 @@
+[
+  {
+    "name": "গ্রামের মোড়ের নাটক — শাশুড়ির কঠিন শর্ত (Shorts/Reels)",
+    "description": "একটি আবেগঘন পারিবারিক নাটকের টানটান মুহূর্ত — ইউটিউব শর্টস ও রিলসের জন্য অপ্টিমাইজড",
+    "aspectRatio": "9:16",
+    "resolution": {
+      "width": 1080,
+      "height": 1920
+    },
+    "fps": 30,
+    "duration": 12,
+    "primaryVideo": {
+      "id": "media-sample-scene",
+      "filename": "sample_natok_scene.mp4",
+      "originalname": "নাটক সিন ১ - ফ্যামিলি ড্রামা (HD).mp4",
+      "url": "/uploads/videos/sample_natok_scene.mp4",
+      "thumbnailUrl": "/uploads/videos/sample_natok_scene_thumb.jpg",
+      "type": "video",
+      "size": 325319,
+      "metadata": {
+        "duration": 12,
+        "width": 1280,
+        "height": 720,
+        "aspectRatio": "16:9",
+        "fps": 30,
+        "codec": "h264",
+        "audioCodec": "aac",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitrate": "217k",
+        "size": 325319
+      }
+    },
+    "frames": [],
+    "extraFrames": [],
+    "hook": {
+      "enabled": true,
+      "duration": 3,
+      "hookText": "শেষ পর্যন্ত শাশুড়ি কী বলে ফেলল শুনলে চমকে যাবেন!",
+      "titleAnimation": "neon-pulse",
+      "soundEffectUrl": "/uploads/audio/sfx_dramatic_boom.mp3",
+      "zoomEffect": true,
+      "slowMotion": false
+    },
+    "story": {
+      "topic": "গ্রামের যৌথ পরিবারের এক রহস্যময় ও আবেগঘন দ্বন্দ্ব",
+      "genre": "Family Drama",
+      "language": "Bangla",
+      "tone": "Emotional and suspenseful",
+      "title": "ভাগ্যের নির্মম পরিহাস — রক্ত কখনো পর হয় না",
+      "synopsis": "দশ বছর পর বিদেশে থেকে ফিরে আসা ছোট ছেলের সামনে মা যখন সত্যিটা প্রকাশ করলেন, তখন সবার চোখেই জল।",
+      "hookOpening": "চোখের পলক ফেলার আগেই বদলে গেল পুরো পরিবারের ভাগ্য!",
+      "characters": [
+        {
+          "name": "রহিমা খাতুন",
+          "role": "মা / শাশুড়ি",
+          "description": "কঠোর স্বভাবের অন্তরালে স্নেহশীল এক মা"
+        },
+        {
+          "name": "সাব্বির",
+          "role": "প্রবাসী ছোট ছেলে",
+          "description": "পরিশ্রমী কিন্তু সত্য জানতে ব্যাকুল এক যুবক"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneNumber": 1,
+          "title": "ঘরে ফেরা ও বিস্ময়",
+          "narration": "দশটি বছর পর যখন সাব্বির গ্রামের পুরোনো ভিটায় পা রাখল, চারপাশের সবকিছু যেন এক অচেনা নীরবতায় স্তব্ধ হয়ে ছিল।",
+          "duration": 4.5,
+          "visualPrompt": "Cinematic Bangladeshi village mud house doorway, young man with luggage arriving at dusk, golden sunset, dramatic shadows",
+          "cameraAction": "slow zoom-in",
+          "bgmSuggestion": "Emotional Sarod & Flute",
+          "soundEffect": "Dramatic Thud"
+        },
+        {
+          "sceneNumber": 2,
+          "title": "মায়ের নীরব কান্না",
+          "narration": "মা কোনো কথা বললেন না। শুধু কাঁপতে থাকা হাতে আলমারির সেই পুরোনো দলিলটা বের করে এগিয়ে দিলেন।",
+          "duration": 5,
+          "visualPrompt": "Close up of an elderly Bengali mother with tears in eyes holding an old yellowed paper deed, cinematic rim lighting, 8k",
+          "cameraAction": "pan-right",
+          "bgmSuggestion": "Emotional Sarod & Flute",
+          "soundEffect": "Tension Riser"
+        },
+        {
+          "sceneNumber": 3,
+          "title": "সত্যের মুখোমুখি ও সিদ্ধান্ত",
+          "narration": "সাব্বির বুঝতে পারল, যা সে ভুল ভেবেছিল, তা আসলে তার জন্য মায়ের জীবনের সবচেয়ে বড় ত্যাগ ছিল।",
+          "duration": 4.5,
+          "visualPrompt": "Young man crying touching mother's feet on a traditional veranda in rural Bangladesh, intense emotional cinema lighting",
+          "cameraAction": "slow-motion pull out",
+          "bgmSuggestion": "Emotional Sarod & Flute",
+          "soundEffect": "Dramatic Boom"
+        }
+      ],
+      "callToAction": "এমন হৃদয়স্পর্শী সত্যের সামনে আপনি কী করতেন? কমেন্টে জানান ও সাবস্ক্রাইব করুন!",
+      "suggestedTags": [
+        "#BanglaNatok",
+        "#Shorts",
+        "#EmotionalDrama",
+        "#FamilyStory",
+        "#NatokVibe"
+      ]
+    },
+    "voice": {
+      "language": "Bangla",
+      "voiceName": "Kore",
+      "speed": 1,
+      "pitch": 0,
+      "emotion": "Emotional and dramatic Bangla drama voiceover",
+      "narrationText": "দশটি বছর পর যখন সাব্বির গ্রামের পুরোনো ভিটায় পা রাখল, চারপাশের সবকিছু যেন স্তব্ধ হয়ে ছিল। মা কোনো কথা না বলে কাঁপতে থাকা হাতে পুরোনো দলিলটি তুলে দিলেন।"
+    },
+    "videoEffects": {
+      "brightness": 5,
+      "contrast": 15,
+      "saturation": 10,
+      "blur": 0,
+      "grayscale": false,
+      "sepia": false,
+      "hFlip": false,
+      "vFlip": false,
+      "speed": 1,
+      "fadeIn": true,
+      "fadeOut": true,
+      "zoom": 1.05
+    },
+    "subtitles": [
+      {
+        "id": "sub-1",
+        "startTime": 0.5,
+        "endTime": 3.8,
+        "text": "দশ বছর পর যখন সাব্বির বাড়ি ফিরল...",
+        "fontSize": 24,
+        "color": "#fbbf24",
+        "outlineColor": "#000000",
+        "outlineWidth": 3,
+        "bgColor": "rgba(0,0,0,0.6)",
+        "position": "bottom",
+        "fontFamily": "Hind Siliguri"
+      },
+      {
+        "id": "sub-2",
+        "startTime": 4,
+        "endTime": 8.5,
+        "text": "মায়ের নীরব কান্না পুরো পরিবেশ স্তব্ধ করে দিল!",
+        "fontSize": 24,
+        "color": "#ffffff",
+        "outlineColor": "#000000",
+        "outlineWidth": 3,
+        "bgColor": "rgba(0,0,0,0.6)",
+        "position": "bottom",
+        "fontFamily": "Hind Siliguri"
+      },
+      {
+        "id": "sub-3",
+        "startTime": 9,
+        "endTime": 13.5,
+        "text": "রক্ত কখনো পর হয় না — চরম সত্য উন্মোচন",
+        "fontSize": 26,
+        "color": "#38bdf8",
+        "outlineColor": "#000000",
+        "outlineWidth": 3,
+        "bgColor": "rgba(0,0,0,0.6)",
+        "position": "bottom",
+        "fontFamily": "Hind Siliguri"
+      }
+    ],
+    "audio": {
+      "originalVolume": 30,
+      "voiceoverVolume": 100,
+      "bgmUrl": "/uploads/audio/bgm_emotional_drama.mp3",
+      "bgmVolume": 45,
+      "bgmFadeIn": true,
+      "bgmFadeOut": true,
+      "audioDucking": true,
+      "sfxUrl": "/uploads/audio/sfx_dramatic_boom.mp3",
+      "sfxVolume": 85
+    },
+    "branding": {
+      "enabled": true,
+      "channelName": "Soft Cloud BD Studio",
+      "watermarkText": "Soft Cloud BD",
+      "position": "top-right",
+      "opacity": 85,
+      "size": 18,
+      "showChannelBanner": true
+    },
+    "timelineClips": [
+      {
+        "id": "tc-2",
+        "track": "bgm",
+        "name": "Emotional Sarod BGM",
+        "start": 0,
+        "duration": 12,
+        "sourceUrl": "/uploads/audio/bgm_emotional_drama.mp3",
+        "color": "#06b6d4"
+      },
+      {
+        "id": "tc-3",
+        "track": "text",
+        "name": "Hook Title & Subtitles",
+        "start": 0,
+        "duration": 12,
+        "text": "দশ বছর পর যখন সাব্বির বাড়ি ফিরল...",
+        "color": "#eab308"
+      },
+      {
+        "id": "tc-1793730366376",
+        "track": "video",
+        "name": "নাটক সিন ১ - ফ্যামিলি ড্রামা (HD)",
+        "start": 0,
+        "duration": 12,
+        "sourceUrl": "/uploads/videos/sample_natok_scene.mp4",
+        "color": "#8b5cf6"
+      }
+    ],
+    "id": "proj-natok-demo-01",
+    "createdAt": "2026-11-02T10:00:00.000Z",
+    "updatedAt": "2026-11-03T19:28:24.393Z"
+  }
+]

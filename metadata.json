@@ -1,0 +1,6 @@
+{
+  "name": "Natok Automation Pro V2",
+  "description": "AI Video Creation Studio for Bangla drama, storytelling, Shorts, Reels & slideshow videos by Soft Cloud BD",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
